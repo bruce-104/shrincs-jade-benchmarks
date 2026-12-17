@@ -1,0 +1,33 @@
+jade  commit 6e334caaed9d0fa5177aed60881fbdacde7a9081  tree 1b2afbe1ff42c74e75830d63803f4123bafc2192
+75b0e10486fc90336f88abc0a977c7060645a7e0  jade/LICENSE
+0ba43e0664d52c3555561c0c3f46bccd32ce587f  jade/test_shrincs_bip.py
+a2854128a84e9c83a6c77aa24418570151a74784  jade/main/process/sign_shrincs_bip.c
+2ef9c439b96722ee0dd6fd897221d3b84a84dbb5  jade/main/storage.c
+24393482bb6e81c66b6abc16413b2c65943e879b  jade/main/shrincs_bip/shr_bds.c
+f92ce82822801852a402c6452c747760c3344d82  jade/main/shrincs_bip/shr_bds.h
+6bbc0e67c2755e9553df796ff182666c2058add8  jade/main/shrincs_bip/shr_fors.c
+6e88def9ccfad7ffd3361b828914559f1538228f  jade/main/shrincs_bip/shr_fors.h
+adc205367638fb9cf79b4a53649bcdbcb11ea50d  jade/main/shrincs_bip/shr_fxmss.c
+b83e7d7ddb15cd66e4363dc8f87116e0eec3e5a0  jade/main/shrincs_bip/shr_fxmss.h
+5f892132b160b6689cccc904833a21fea3031434  jade/main/shrincs_bip/shr_hash.c
+fe479ab90c15c6be29f6c78fe52a03a0ba5db2a2  jade/main/shrincs_bip/shr_hash.h
+dda0364e952b825f0277ae41e59707737a3c4735  jade/main/shrincs_bip/shr_params.h
+b90b2b01e859dfd5c271e86e0277f9f8f7d3e416  jade/main/shrincs_bip/shr_pool.c
+c4e18e6c06b8bcb20a64b0fcebcc0a32a17ceb89  jade/main/shrincs_bip/shr_pool.h
+a0fc87380b9f2fe48b6ed7a06c6fc92ad48110b9  jade/main/shrincs_bip/shr_wots.c
+f5d7cc13b7b8af317f7ea20b6539639a958c55ea  jade/main/shrincs_bip/shr_wots.h
+bcc55c6bf0051660d0e83ad5857f987864bdb659  jade/main/shrincs_bip/shr_xmss.c
+e29a094c10e6686b89b4448bf3cf1642bb773ed3  jade/main/shrincs_bip/shr_xmss.h
+b77d097bdd3756231a63864d5c2df106d57f7df0  jade/main/shrincs_bip/shrincs_bip.c
+532d517fdebe2b9218e8609733ff07402ad7e063  jade/main/shrincs_bip/shrincs_bip.h
+d0c2247a06dcd877bb3645dd62a2dce134a25372  jade/main/slh_dsa/sha2_256.c
+1128e591fd27289c6295051d2a67fe90d96f2623  jade/main/slh_dsa/sha2_api.h
+48eabf2485dfa8dde7ed53e6686f774c951367f4  jade/main/slh_dsa/slh_sys.h
+83046fca704b5dbb6bcacfbcfc30d4a2a7db5019  jade/main/slh_dsa/cbmc.h
+9e10c678da5658249a02d21b501bf92ee1736198  jade/main/slh_dsa/plat_local.h
+9a68a9519bb6b3479b8d666244ef323f31373b1b  jade/main/pq_hw_sha.c
+20cb18e0820eb5b4a6466d17e63c933e441e8fd2  jade/main/pq_hw_sha.h
+pr59  commit 2c0c8fded43a42bea6d64300a1cc95f6a6f805b4  tree e6eb7d45ffb028dfbab239be23ef2c94e385ca30
+53c5b8fa9cefd022f51291c0af5585772d72e3d0  pr59/gen_test_vectors.py
+5a3a20d8479114c0fcccc290abd79563f1d0986a  pr59/impl/shrincs.py
+67641771e35585331279c84a53b8a789dd9fd7ab  pr59/impl/caches.py
